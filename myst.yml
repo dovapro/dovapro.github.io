@@ -13,7 +13,7 @@ project:
     - file: index.md
     - file: lecture_16_example.ipynb
     - file: project_1.ipynb
-    - file: project_2.ipynb
+    - file: project2/project_2.ipynb
     - file: lab_10.ipynb
     
 site:
